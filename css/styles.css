@@ -955,3 +955,27 @@ nav {
 
 }
 
+
+/* Vietnam visit: editorial highlight and event photo story. */
+.event-feature { border-bottom: 1px solid var(--line); }
+.event-feature .exchange-grid { align-items: center; }
+.event-feature-photo img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.event-feature-copy h3 { font-size: clamp(1.7rem, 2.5vw, 2.2rem); margin: 14px 0 20px; }
+.event-feature-copy .button { margin-top: 24px; }
+.photo-credit, .event-sources { font-size: 11px; color: var(--muted); margin-top: 16px; line-height: 1.8; }
+.event-story h1 { max-width: 900px; }
+.event-facts { display: grid; grid-template-columns: 1fr 1fr 1.5fr; gap: 24px; padding: 24px 0; margin: 24px 0 32px; border-block: 1px solid var(--line); }
+.event-facts dt { font-size: 10px; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
+.event-facts dd { margin: 8px 0 0; font-size: 14px; }
+.event-cover { margin-bottom: 42px; }
+.event-cover img { width: 100%; height: auto; }
+.event-cover figcaption { font-size: 11px; color: var(--muted); margin-top: 10px; }
+.event-story section > p:not(.eyebrow):not(.photo-credit) { max-width: 820px; }
+.event-photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.event-photo-grid img, .event-photo-grid .photo-link img { height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.biography-highlight { border-block: 1px solid var(--line); padding: 25px 0; margin: 35px 0; }
+.biography-highlight h2 { margin-top: 12px; }
+@media (max-width: 580px) {
+ .event-facts, .event-photo-grid { grid-template-columns: 1fr; }
+ .event-facts { gap: 16px; }
+}
