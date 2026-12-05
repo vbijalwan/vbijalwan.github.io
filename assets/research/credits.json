@@ -1,0 +1,50 @@
+[
+  {
+    "file": "wearable-har.webp",
+    "title": "Wearable-sensor activity recognition",
+    "source": "Delta_Talk_on_HAR.pptx",
+    "slide": 89,
+    "related_publication": "https://doi.org/10.1108/IR-09-2020-0187",
+    "processing": "Extracted embedded image; original dimensions retained; encoded as WebP for the website."
+  },
+  {
+    "file": "interpretable-har.webp",
+    "title": "Interpretable HAR pipeline",
+    "source": "Delta_Talk_on_HAR.pptx",
+    "slide": 90,
+    "related_publication": "https://doi.org/10.1109/JSEN.2024.3418496",
+    "processing": "Extracted embedded image; original dimensions retained; encoded as WebP for the website."
+  },
+  {
+    "file": "sma-caterpillar.webp",
+    "title": "SMA-based caterpillar robot",
+    "source": "Delta_Talk_on_HAR.pptx",
+    "slide": 109,
+    "related_publication": "https://doi.org/10.1007/s00542-023-05470-5",
+    "processing": "Extracted embedded image; original dimensions retained; encoded as WebP for the website."
+  },
+  {
+    "file": "actuator-control.webp",
+    "title": "SMA actuator control setup",
+    "source": "Delta_Talk_on_HAR.pptx",
+    "slide": 110,
+    "related_publication": "https://doi.org/10.1007/s00542-023-05516-8",
+    "processing": "Extracted embedded image; original dimensions retained; encoded as WebP for the website."
+  },
+  {
+    "file": "robotic-hand.webp",
+    "title": "SMA-actuated robotic hand",
+    "source": "Delta_Talk_on_HAR.pptx",
+    "slide": 111,
+    "related_publication": "https://doi.org/10.1109/TMRB.2023.3315783",
+    "processing": "Extracted embedded image; original dimensions retained; encoded as WebP for the website."
+  },
+  {
+    "file": "instrumented-insole.webp",
+    "title": "Instrumented pressure-sensing insole",
+    "source": "Delta_Talk_on_HAR.pptx",
+    "slide": 116,
+    "related_publication": null,
+    "processing": "Extracted embedded image; original dimensions retained; encoded as WebP for the website."
+  }
+]

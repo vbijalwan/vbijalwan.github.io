@@ -21,3 +21,22 @@ body{background:var(--paper)}.topbar{background:var(--topbar)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 .spotlight-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.spotlight-card{padding-top:22px;border-top:2px solid var(--line);display:flex;flex-direction:column;align-items:flex-start}.spotlight-card:hover{border-color:var(--accent)}.spotlight-card h3{font-size:24px;margin:16px 0}.spotlight-card p{font-size:13px;margin-bottom:22px}.spotlight-card .text-link{font-size:10px;white-space:normal;margin-top:auto}@media(max-width:900px){.spotlight-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:580px){.spotlight-grid{grid-template-columns:1fr;gap:30px}}
+
+/* Presentation figures: preserve every label and diagram boundary. */
+.research-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.research-photo-grid figure{border-radius:6px;overflow:hidden;background:var(--card-surface)}
+.research-photo-grid img,.research-photo-grid .photo-link img{height:260px;aspect-ratio:auto;object-fit:contain;background:#fff;padding:14px;width:100%}
+.research-photo-grid figcaption{padding:23px}
+.research-photo-grid h3{font-size:23px;margin:0 0 12px}
+.research-photo-grid figcaption p{font-size:13px;margin-bottom:12px}
+.research-photo-grid small{font-size:10px;color:var(--muted);display:block}
+.research-paper-link{display:inline-block;font-size:11px;margin-top:14px;text-underline-offset:4px}
+.gallery-help{font-size:11px;color:var(--muted);margin-bottom:20px}
+.research-preview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.research-preview-card{text-decoration:none;display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--card-surface)}
+.research-preview-card>div{background:white;padding:16px;height:220px;display:flex;align-items:center;justify-content:center}
+.research-preview-card img{width:100%;height:100%;object-fit:contain}
+.research-preview-card h3{font-size:21px;line-height:1.35;padding:22px}
+.research-preview-card:hover h3{color:var(--accent)}
+@media(max-width:850px){.research-preview-grid{grid-template-columns:1fr}.research-preview-card>div{height:250px}}
+@media(max-width:580px){.research-photo-grid{grid-template-columns:1fr}.research-photo-grid img,.research-photo-grid .photo-link img{height:230px}}
