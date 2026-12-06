@@ -49,3 +49,6 @@ body{background:var(--paper)}.topbar{background:var(--topbar)}
 @media(min-width:851px) and (max-width:1150px){#primaryNav{gap:10px}#primaryNav>a{font-size:11px}}
 @media(max-width:850px){.mentor-grid{grid-template-columns:1fr}.student-directory{grid-template-columns:repeat(2,minmax(0,1fr))}.people-home{grid-template-columns:1fr;gap:30px}.people-home-note{padding:25px}}
 @media(max-width:580px){.mentor-card{display:block;padding:24px}.person-initials{margin-bottom:20px}.student-directory{grid-template-columns:1fr}.people-home-note p{font-size:27px}}
+
+/* User-supplied academic photographs; preserve the full image. */
+.academic-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin:1.6rem 0 2.4rem;align-items:start}.academic-photo-grid figure{margin:0;overflow:hidden;border-radius:16px;border:1px solid var(--line)}.academic-photo-grid img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain}.academic-photo-grid figcaption{padding:1rem 1.2rem;line-height:1.6}.academic-photo-wide{grid-template-columns:minmax(0,1fr);max-width:960px}.academic-photo-grid button{display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in}@media(max-width:680px){.academic-photo-grid{grid-template-columns:minmax(0,1fr)}}
