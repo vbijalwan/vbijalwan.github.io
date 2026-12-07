@@ -16,3 +16,5 @@ body{background-image:radial-gradient(ellipse at 100% 0%,#638dff0c,transparent 4
 .photo-grid figure{transition:box-shadow .2s}.photo-grid figure:hover{box-shadow:0 10px 30px #102d3520}.content>h1{background:linear-gradient(110deg,var(--ink),var(--teal));background-clip:text;-webkit-background-clip:text;color:transparent}
 @media(max-width:700px){.journey-grid{grid-template-columns:1fr}.motion-field i{width:280px;height:280px;right:-100px}.portrait-panel{border-radius:20px}.journey-stop{padding:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.motion-field i{animation:none}*,*::before,*::after{transition:none!important;animation:none!important}}
+/* Small visual responses without moving the page layout. */
+@media(prefers-reduced-motion:no-preference){.photo-link{overflow:hidden}.photo-link img{transition:transform .35s ease}.photo-link:hover img{transform:scale(1.025)}.journey-stop summary b{transition:transform .2s ease}.tool-button{transition:background .2s ease,box-shadow .2s ease}.tool-button:hover{box-shadow:0 3px 12px #087b7820}}
