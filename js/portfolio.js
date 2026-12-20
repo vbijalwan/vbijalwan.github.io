@@ -51,7 +51,7 @@
     korea:['2022–2023 · SOUTH KOREA','Hanbat National University','Postdoctoral research in Daejeon with the Intelligent Control and Robotics Systems Lab, focusing on soft robotics and intelligent control.','pages/research.html#robotics','Soft robotics research ↗'],
     germany:['2024 · GERMANY','FAU Erlangen–Nürnberg','DAAD AI-NET fellowship and visiting research in the Safety and Security in AI cohort.','pages/awards.html#daad-record','Fellowship and recognition ↗'],
     malaysia:['2025 · MALAYSIA','Universiti Teknologi MARA','Collaborative global teaching through the CGCT programme, connecting intelligent control and international academic exchange.','pages/biography.html#employment-history','Academic biography ↗'],
-    vietnam:['2026 · VIETNAM','ICTU, Thai Nguyen','Invited talk and panel at the Physical AI Convention, connecting soft robotics, human movement and trustworthy AI.','pages/vietnam-physical-ai-2026.html','Visit recap and photographs ↗']
+    vietnam:['2026 · VIETNAM','Phenikaa University & ICTU','Visiting Professor at Phenikaa University, Hanoi, since July 2026. Invited talk and panel at ICTU in Thai Nguyen at the Physical AI Convention, connecting soft robotics, human movement and trustworthy AI.','pages/vietnam-physical-ai-2026.html','Visit recap and photographs ↗']
   };
   const pins=[...document.querySelectorAll('.atlas-pin')], atlas=$('atlasCanvas');
   if(pins.length && atlas){
