@@ -9,17 +9,6 @@ document.addEventListener('keydown', event => { if (event.key === 'Escape' && na
 nav?.addEventListener('click', event => { if (event.target.closest('a')) closeMenu(); });
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
-const search = document.getElementById('publicationSearch');
-if (search) {
- const lists = [...document.querySelectorAll('main ol')];
- const records = lists.flatMap(list => [...list.children].filter(item => item.tagName === 'LI'));
- const update = () => {
-  const query = search.value.toLocaleLowerCase().trim(); let count = 0;
-  records.forEach(item => { item.hidden = !item.textContent.toLocaleLowerCase().includes(query); if (!item.hidden) count++; });
-  lists.forEach(list => { const empty = [...list.children].every(item => item.hidden); list.hidden = empty; const heading = list.previousElementSibling; if (heading?.tagName === 'H2') heading.hidden = empty; });
-  document.getElementById('searchStatus').textContent = count ? `${count} of ${records.length} records shown` : 'No matching publications. Try another title, author, venue or year.';
- }; search.addEventListener('input', update); update();
-}
 const photos = document.querySelectorAll('.photo-grid figure');
 if (photos.length) {
  const dialog = document.createElement('dialog'); dialog.setAttribute('aria-label', 'Photo viewer');
