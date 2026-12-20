@@ -102,12 +102,24 @@
     } else if (location.hostname !== 'vbijalwan.github.io') {
       viewCount.textContent = 'Preview';
     } else {
-      const controller = new AbortController(); const timeout=setTimeout(() => controller.abort(), 8000);
-      fetch('https://counterapi.com/api/vbijalwan.github.io/view/homepage', { signal:controller.signal,credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store' })
-        .then(response => { if (!response.ok) throw Error('Counter unavailable'); return response.json(); })
-        .then(data => { if (!Number.isSafeInteger(data.value) || data.value<0) throw Error('Invalid counter'); viewCount.textContent=data.value.toLocaleString(); })
-        .catch(() => { viewCount.textContent='Unavailable'; })
-        .finally(() => clearTimeout(timeout));
+      // Use the provider's SVG badge directly, so the counter does not depend on cross-origin JSON requests.
+      // Only one badge request per page load; never retry an increment automatically.
+      const badge = new Image();
+      badge.alt = 'Live homepage page-view count';
+      badge.className = 'homepage-counter-badge';
+      badge.referrerPolicy = 'no-referrer';
+      viewCount.textContent = 'Loading…';
+      const timeout = setTimeout(() => { viewCount.textContent = 'Counter temporarily unavailable'; }, 12000);
+      badge.addEventListener('load', () => {
+        clearTimeout(timeout);
+        if (badge.naturalWidth > 0) viewCount.replaceChildren(badge);
+        else viewCount.textContent = 'Counter temporarily unavailable';
+      }, {once:true});
+      badge.addEventListener('error', () => {
+        clearTimeout(timeout);
+        viewCount.textContent = 'Counter temporarily unavailable';
+      }, {once:true});
+      badge.src = 'https://hits.sh/vbijalwan.github.io.svg?label=page%20views&color=267e74&labelColor=14243d&style=for-the-badge';
     }
   }
 })();
