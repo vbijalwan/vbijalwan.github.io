@@ -32,6 +32,23 @@ a.bio-institution-logo:hover,a.bio-institution-logo:focus-visible{outline:2px so
 .bio-institution-logos--paired .bio-institution-logo{height:58px}
 .content li.bio-fellowship-entry{list-style:none;padding:12px 0 12px 0;margin-left:-24px}
 @media(max-width:480px){.content .bio-institution-list>li{padding:14px}.content .bio-institution-entry{gap:12px;flex-direction:column}.bio-institution-logos{flex-basis:auto;justify-content:flex-start}.bio-institution-logos--paired .bio-institution-logo{width:112px}}
+</style>
+<style id="published-books-styles">
+.book-gallery-section{margin:32px 0 42px;padding:24px 0;border-top:1px solid var(--line)}
+.book-gallery-section h2{margin:0 0 18px}
+.book-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:14px}
+.book-gallery-card{display:flex;flex-direction:column;align-items:center;margin:0;padding:14px 10px 16px;min-width:0;border:1px solid var(--line);border-radius:12px;background:var(--card-surface);text-align:center}
+.book-cover-link{display:flex;align-items:center;justify-content:center;width:100%;height:200px;margin-bottom:14px;text-decoration:none}
+.book-cover-frame{display:block;height:100%;max-width:100%;aspect-ratio:var(--cover-ratio);overflow:hidden;border-radius:4px;box-shadow:0 5px 16px #0003;transition:transform .18s ease,box-shadow .18s ease}
+.book-cover-frame img{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;border-radius:0}
+.book-cover-frame--wrap img{object-fit:cover;object-position:right center}
+.book-cover-link:hover .book-cover-frame,.book-cover-link:focus-visible .book-cover-frame{transform:translateY(-3px);box-shadow:0 9px 20px #0004}
+.book-cover-link:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.book-gallery-card figcaption{display:flex;flex-direction:column;gap:5px;align-items:center;line-height:1.4;font-size:13px;color:var(--muted)}
+.book-gallery-card strong{font-size:14px;color:var(--ink);line-height:1.3}
+.book-gallery-card .book-role{font-weight:600;color:var(--teal)}
+@media(max-width:420px){.book-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.book-gallery-card{padding:10px 6px}.book-cover-link{height:160px}}
+@media(prefers-reduced-motion:reduce){.book-cover-frame{transition:none}.book-cover-link:hover .book-cover-frame,.book-cover-link:focus-visible .book-cover-frame{transform:none}}
 </style></head>
 <body><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><div class="wrap header-inner"><a class="brand" href="../index.html"><span class="monogram">VB<span>.</span></span><span>Vishwanath Bijalwan<small>RESEARCHER · EDUCATOR</small></span></a><button class="nav-toggle" id="navToggle" aria-controls="primaryNav" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button><nav id="primaryNav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../pages/biography.html" aria-current="page">Biography</a><a href="../pages/research.html">Research</a><a href="../pages/publications.html">Publications</a><a href="../pages/teaching.html">Teaching</a><a href="../pages/people.html">People</a><a href="../pages/awards.html">Awards</a><a href="../pages/blog.html">Notes</a></nav><div class="header-tools js-only"><button type="button" class="tool-button" id="siteSearchOpen" aria-label="Search this website" title="Search (Ctrl or Command + K)"><span aria-hidden="true">⌕</span><span class="tool-word">Search</span></button><button type="button" class="tool-button" id="themeToggle" aria-label="Switch to dark theme" aria-pressed="false" title="Switch theme"><span aria-hidden="true">◐</span></button></div></div></header>
 <main id="main" class="wrap content"><p class="eyebrow">VISHWANATH BIJALWAN / BIOGRAPHY</p>
@@ -236,6 +253,7 @@ a.bio-institution-logo:hover,a.bio-institution-logo:focus-visible{outline:2px so
       <div class="photo-block">
         <img src="../assets/avatar.jpg" alt="Dr. Vishwanath Bijalwan" loading="lazy">
       </div>
+      <p><a class="text-link" href="#published-books">Published books ↗</a></p>
       <p><a class="text-link" href="#academic-profiles">Academic &amp; professional profiles ↗</a></p>
 
       <p>
@@ -250,6 +268,41 @@ a.bio-institution-logo:hover,a.bio-institution-logo:focus-visible{outline:2px so
     </aside>
 
   </article>
+<section class="book-gallery-section" id="published-books" aria-labelledby="published-books-heading">
+  <h2 id="published-books-heading">Published Books</h2>
+  <div class="book-gallery">
+    <figure class="book-gallery-card">
+      <a class="book-cover-link" href="../assets/books/digital-electronics.webp" target="_blank" rel="noopener noreferrer" aria-label="View Digital Electronics cover (opens in a new tab)">
+        <span class="book-cover-frame book-cover-frame--wrap" style="--cover-ratio:0.745"><img src="../assets/books/digital-electronics.webp" alt="Digital Electronics book cover" loading="lazy" decoding="async"></span>
+      </a>
+      <figcaption><strong>Digital Electronics</strong><span>Fundamentals, Design and an Introduction to Quantum Computing</span><span class="book-role">Co-author</span><span>Neel Kamal Prakashan</span></figcaption>
+    </figure>
+    <figure class="book-gallery-card">
+      <a class="book-cover-link" href="../assets/books/learning-to-learn.webp" target="_blank" rel="noopener noreferrer" aria-label="View Learning to Learn cover (opens in a new tab)">
+        <span class="book-cover-frame" style="--cover-ratio:0.62890625"><img src="../assets/books/learning-to-learn.webp" alt="Learning to Learn book cover" loading="lazy" decoding="async"></span>
+      </a>
+      <figcaption><strong>Learning to Learn</strong><span>Reinforcement Learning Explained for Humans</span><span class="book-role">Co-author</span></figcaption>
+    </figure>
+    <figure class="book-gallery-card">
+      <a class="book-cover-link" href="../assets/books/mathematics-for-robotics.webp" target="_blank" rel="noopener noreferrer" aria-label="View Mathematics for Robotics cover (opens in a new tab)">
+        <span class="book-cover-frame" style="--cover-ratio:0.625"><img src="../assets/books/mathematics-for-robotics.webp" alt="Mathematics for Robotics book cover" loading="lazy" decoding="async"></span>
+      </a>
+      <figcaption><strong>Mathematics for Robotics</strong><span>Learn all math you need to excel in robotics</span><span class="book-role">Co-editor</span><span>Vision Mentors Ltd.</span></figcaption>
+    </figure>
+    <figure class="book-gallery-card">
+      <a class="book-cover-link" href="../assets/books/objective-digital-electronics.webp" target="_blank" rel="noopener noreferrer" aria-label="View Objective Digital Electronics cover (opens in a new tab)">
+        <span class="book-cover-frame book-cover-frame--wrap" style="--cover-ratio:0.733"><img src="../assets/books/objective-digital-electronics.webp" alt="Objective Digital Electronics book cover" loading="lazy" decoding="async"></span>
+      </a>
+      <figcaption><strong>Objective Digital Electronics</strong><span>MCQ with Answer Key</span><span class="book-role">Co-author</span><span>Neel Kamal Prakashan</span></figcaption>
+    </figure>
+    <figure class="book-gallery-card">
+      <a class="book-cover-link" href="../assets/books/julia-programming.webp" target="_blank" rel="noopener noreferrer" aria-label="View Julia Programming cover (opens in a new tab)">
+        <span class="book-cover-frame book-cover-frame--wrap" style="--cover-ratio:0.748"><img src="../assets/books/julia-programming.webp" alt="Julia Programming book cover" loading="lazy" decoding="async"></span>
+      </a>
+      <figcaption><strong>Julia Programming</strong><span class="book-role">Co-author</span><span>Namya Press</span></figcaption>
+    </figure>
+  </div>
+</section>
 <section class="profile-section" id="academic-profiles" aria-labelledby="academic-profiles-heading">
   <div class="profile-heading"><h2 id="academic-profiles-heading">Academic &amp; professional profiles</h2></div>
   <div class="profile-grid"><a class="profile-card" href="https://scholar.google.co.in/citations?user=9hp9lw0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar (opens in a new tab)"><span class="profile-icon profile-icon--blue" aria-hidden="true">GS</span><span class="profile-card-copy"><strong>Google Scholar</strong><small>Citations &amp; publications</small></span><span class="profile-arrow" aria-hidden="true">↗</span></a>
