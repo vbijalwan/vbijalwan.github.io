@@ -1,7 +1,7 @@
 [
   {
     "title": "Human movement, in motion",
-    "text": "Interactive illustrative gait cycle, hip knee ankle joint motion, wearable sensing biomechanics, synthetic animation not participant data.",
+    "text": "Interactive synthetic gait-cycle animation: eight gait phases (initial contact, loading response, midstance, terminal stance, pre-swing, initial swing, mid-swing, terminal swing), stance and swing, synchronized left and right foot-contact timeline, phase selection, adjustable playback and joint motion. Illustrative biomechanics, not participant data.",
     "url": "index.html#interactive-gait",
     "type": "Research demonstration"
   },

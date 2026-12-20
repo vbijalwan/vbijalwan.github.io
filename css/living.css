@@ -143,3 +143,36 @@ body{background:var(--paper);font-size:16px;line-height:1.7;font-family:var(--sa
 
 /* Mentor portraits: original supplied photographs, with no cropping. */
 .mentor-card--portrait{align-items:flex-start;gap:18px}.mentor-photo{display:block;flex:0 0 132px;width:132px;border:1px solid var(--line);border-radius:10px;background:var(--soft-surface);overflow:hidden;transition:box-shadow .2s ease}.mentor-photo img{width:100%;height:auto;max-height:200px;object-fit:contain;background:var(--soft-surface);display:block}.mentor-photo:hover,.mentor-photo:focus-visible{box-shadow:0 5px 18px #14243d26}.mentor-card>div{min-width:0}.mentor-tribute{overflow-wrap:break-word}.mentor-affiliation{line-height:1.65!important}@media(max-width:580px){.mentor-photo{width:min(100%,180px);margin-bottom:19px}.mentor-photo img{max-height:220px}.mentor-card--portrait{display:block}}
+
+/* Interactive eight-phase gait explorer */
+.gait-lab-expanded{align-items:start;gap:24px;}
+.gait-lab-expanded .gait-copy{padding:10px 14px 0 0;}
+.gait-current{min-height:145px;}
+.gait-phase-group{display:inline-block;color:var(--teal);font-size:12px;font-weight:700;letter-spacing:.05em;}
+.gait-current h3{margin:8px 0 10px;}
+.gait-contact{padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--soft-surface);margin:15px 0;}
+.gait-contact-title{display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;font-size:12px;color:var(--ink);}
+#gaitSupport{font-size:11px;}
+.gait-contact-axis{display:flex;justify-content:space-between;margin:12px 0 4px 38px;font-size:10px;color:var(--muted);}
+.gait-contact-row{display:grid;grid-template-columns:30px 1fr;align-items:center;gap:8px;margin-bottom:9px;font-size:11px;color:var(--ink);}
+.gait-contact-track{position:relative;height:12px;border-radius:4px;background:#82949c35;}
+.gait-contact-seg{position:absolute;top:0;height:100%;border-radius:3px;}
+.gait-contact-seg.left{background:#299b8b;}.gait-contact-seg.right{background:#c2964b;}
+.gait-contact-cursor{position:absolute;left:0;top:-4px;bottom:-4px;width:2px;background:var(--ink);z-index:1;transform:translateX(-1px);}
+.gait-contact small{font-size:10px;color:var(--muted);}
+.gait-phase-explorer{grid-column:1/-1;min-width:0;border-top:1px solid var(--line);padding:18px 0 0;}
+.gait-explorer-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px;}
+.gait-explorer-heading h3{margin:0;font-size:20px;}.gait-explorer-heading p{margin:0;color:var(--muted);font-size:12px;}
+.gait-major-phases{display:grid;grid-template-columns:3fr 2fr;gap:5px;margin-bottom:8px;font-size:12px;font-weight:700;}
+.gait-major-phases span{padding:8px 12px;background:#299b8b20;border:1px solid #299b8b70;border-radius:6px;color:var(--ink);}
+.gait-major-phases span+span{background:#c2964b20;border-color:#c2964b70;}
+ .js .gait-phase-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;}
+.gait-phase-button{min-width:0;display:flex;flex-direction:column;align-items:center;gap:5px;padding:6px 4px 10px;background:var(--soft-surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;text-align:center;cursor:pointer;}
+.gait-phase-button[aria-pressed=true]{border-color:#299b8b;box-shadow:inset 0 0 0 2px #299b8b;background:#299b8b18;}
+.gait-phase-button:focus-visible{outline:3px solid #299b8b;outline-offset:2px;}
+.gait-mini{display:block;width:100%;height:auto;aspect-ratio:150/120;background:#101d30;border-radius:5px;}
+.gait-phase-button strong{font-size:11px;line-height:1.3;overflow-wrap:anywhere;}
+.gait-phase-button small{font-size:10px;color:var(--muted);margin-top:auto;}
+.gait-reference{font-size:11px;color:var(--muted);margin:12px 0 0;}
+@media(max-width:1000px){.js .gait-phase-grid{grid-template-columns:repeat(4,minmax(0,1fr));}.gait-mini{max-width:135px;}.gait-current{min-height:0;}}
+@media(max-width:600px){.gait-lab-expanded .gait-copy{padding:8px 4px;} .js .gait-phase-grid{gap:5px;}.gait-phase-button{padding:4px 3px 8px;}.gait-phase-button strong{font-size:10px;}.gait-phase-button small{font-size:9px;}.gait-major-phases{font-size:11px;}.gait-explorer-heading h3{font-size:17px;}}
