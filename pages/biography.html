@@ -26,7 +26,8 @@
 .bio-institution-logos{display:flex;flex:0 0 120px;flex-wrap:wrap;gap:6px;justify-content:center}
 .bio-institution-logo{display:flex;align-items:center;justify-content:center;width:120px;height:76px;padding:8px;background:#fff;border:1px solid #d8e0e4;border-radius:8px;overflow:hidden;text-decoration:none;box-sizing:border-box}
 .bio-institution-logo img{display:block;width:100%;height:100%;object-fit:contain;border-radius:0}
-.bio-institution-logo:hover,.bio-institution-logo:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+a.bio-institution-logo:hover,a.bio-institution-logo:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.bio-education-logo{height:100px;width:112px;padding:5px}.bio-education-text-only{min-width:0}
 .bio-institution-logo--seal img{height:100%;width:60px;object-fit:cover;object-position:right}
 .bio-institution-logos--paired .bio-institution-logo{height:58px}
 .content li.bio-fellowship-entry{list-style:none;padding:12px 0 12px 0;margin-left:-24px}
@@ -134,50 +135,53 @@
       </ul>
 
       <h2 id="education">Education</h2>
-      <ul>
-        <li>
-          <strong>Ph.D., Electronics and Communication Engineering</strong>
-          <br>ICFAI University, Dehradun, India
+      <ul class="bio-institution-list bio-education-list">
+        <li class="bio-institution-entry">
+          <span class="bio-institution-logos"><span class="bio-institution-logo bio-education-logo"><img src="../assets/affiliations/education-icfai-dehradun.webp" alt="The ICFAI University, Dehradun logo" loading="lazy" decoding="async"></span></span>
+          <div class="bio-entry-copy"><strong>Ph.D., Electronics and Communication Engineering</strong>
+          <br>The ICFAI University, Dehradun, India
           <em>October 2017 – April 2022</em>
           <br><br>
           Specialization in Human Gait, Activity Recognition, Biomedical Signal Processing, Robotics, and Deep Learning.
           <br><br>
-          <em>Thesis:</em> Development of a Computational Model for Gait-Based Activities, Pattern Analysis, and Push Recovery Stability of Bipedal Locomotion.
+          <em>Thesis:</em> Development of a Computational Model for Gait-Based Activities, Pattern Analysis, and Push Recovery Stability of Bipedal Locomotion.</div>
         </li>
 
-        <li>
-          <strong>M.Tech (Honours), Digital Communication</strong>
+        <li class="bio-institution-entry">
+          <span class="bio-institution-logos"><span class="bio-institution-logo bio-education-logo"><img src="../assets/affiliations/education-uttarakhand-technical-university.webp" alt="Uttarakhand Technical University logo" loading="lazy" decoding="async"></span></span>
+          <div class="bio-entry-copy"><strong>M.Tech (Honours), Digital Communication</strong>
           <br>Dehradun Institute of Technology, Uttarakhand Technical University, Dehradun, India
           <em>2012</em>
           <br><br>
-          <em>Thesis:</em> Analysis & Design of Joint PHY-MAC Layer for IEEE 802.15.4 Network.
+          <em>Thesis:</em> Analysis & Design of Joint PHY-MAC Layer for IEEE 802.15.4 Network.</div>
         </li>
 
-        <li>
-          <strong>B.Tech, Electronics and Communication Engineering</strong>
-          <br>Dehradun Institute of Technology (Pradesh Technical University, Lucknow, India)
+        <li class="bio-institution-entry">
+          <span class="bio-institution-logos"><span class="bio-institution-logo bio-education-logo"><img src="../assets/affiliations/education-uptu.webp" alt="Uttar Pradesh Technical University logo" loading="lazy" decoding="async"></span></span>
+          <div class="bio-entry-copy"><strong>B.Tech, Electronics and Communication Engineering</strong>
+          <br>Dehradun Institute of Technology, Uttar Pradesh Technical University (UPTU), Lucknow, India
           <br>NBA-accredited branch, First Division
-          <em>2010</em>
+          <em>2010</em></div>
         </li>
 
-        <li>
-          <strong>B.Sc. (PCM) up to IInd year</strong>
+        <li class="bio-education-text-only"><div class="bio-entry-copy"><strong>B.Sc. (PCM) up to IInd year</strong>
           <br>DAV College, Dehradun, HNBGU, Srinagar (Central University)
-          <em>2005</em>
-        </li>
+          <em>2005</em></div></li>
 
-        <li>
-          <strong>XII (PCM) Intermediate</strong>
-          <br>Government Inter College, Purola, Uttarkashi, Uttarakhand State Board, Ramnagar
+        <li class="bio-institution-entry">
+          <span class="bio-institution-logos"><span class="bio-institution-logo bio-education-logo"><img src="../assets/affiliations/education-uttarakhand-board.webp" alt="Uttarakhand Board of School Education logo" loading="lazy" decoding="async"></span></span>
+          <div class="bio-entry-copy"><strong>XII (PCM) Intermediate</strong>
+          <br>Government Inter College, Purola, Uttarkashi<br>Uttarakhand Board of School Education (State Board), Ramnagar
           <em>2003</em>
-          <br>First Division (61%) with distinction in Physics.
+          <br>First Division (61%) with distinction in Physics.</div>
         </li>
 
-        <li>
-          <strong>X (High School)</strong>
-          <br>Government Intermediate College, Purola, UP State Board, Allahabad
+        <li class="bio-institution-entry">
+          <span class="bio-institution-logos"><span class="bio-institution-logo bio-education-logo"><img src="../assets/affiliations/education-up-board.webp" alt="Uttar Pradesh Board of High School and Intermediate Education logo" loading="lazy" decoding="async"></span></span>
+          <div class="bio-entry-copy"><strong>X (High School)</strong>
+          <br>Government Intermediate College, Purola<br>Uttar Pradesh Board of High School and Intermediate Education (State Board), Prayagraj (formerly Allahabad)
           <em>2001</em>
-          <br>First Division (68.8%) with distinctions in Mathematics, Science, and Hindi.
+          <br>First Division (68.8%) with distinctions in Mathematics, Science, and Hindi.</div>
         </li>
       </ul>
 
@@ -225,7 +229,7 @@
         </li>
       </ul>
 
-      <details class="bio-logo-sources"><summary>Institutional logo sources</summary><p>Amity University Punjab, Hanbat National University, FAU, UiTM and Phenikaa: existing homepage logo assets. Other logos: <a href="https://www.careervira.com/en-US/institute/sr-university-warangal">SR University</a>, <a href="https://itgopeshwar.ac.in/">Institute of Technology Gopeshwar</a>, <a href="https://uudoon.in/">Uttaranchal University</a> (current logo), and <a href="https://www.hclinfosystems.in/">HCL Infosystems</a>.</p></details>
+      <details class="bio-logo-sources"><summary>Institutional logo sources</summary><p>Amity University Punjab, Hanbat National University, FAU, UiTM and Phenikaa: existing homepage logo assets. Other logos: <a href="https://www.careervira.com/en-US/institute/sr-university-warangal">SR University</a>, <a href="https://itgopeshwar.ac.in/">Institute of Technology Gopeshwar</a>, <a href="https://uudoon.in/">Uttaranchal University</a> (current logo), and <a href="https://www.hclinfosystems.in/">HCL Infosystems</a>. Education logos were supplied by Dr. Vishwanath Bijalwan.</p></details>
     </section>
 
     <aside>
