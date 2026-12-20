@@ -17,6 +17,20 @@
 .profile-affiliations a{color:var(--teal);text-underline-offset:3px}
 .profile-card:active{transform:none}
 @media(prefers-reduced-motion:reduce){.profile-card,.profile-arrow{transition:none}.profile-card:hover,.profile-card:focus-visible,.profile-card:hover .profile-arrow,.profile-card:focus-visible .profile-arrow{transform:none}}
+</style>
+<style id="biography-institution-styles">
+.content .bio-institution-list{list-style:none;padding:0}
+.content .bio-institution-list>li{margin:0 0 14px;padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--card-surface)}
+.content .bio-institution-entry{display:flex;align-items:flex-start;gap:16px}
+.bio-entry-copy{min-width:0;flex:1;overflow-wrap:break-word}
+.bio-institution-logos{display:flex;flex:0 0 120px;flex-wrap:wrap;gap:6px;justify-content:center}
+.bio-institution-logo{display:flex;align-items:center;justify-content:center;width:120px;height:76px;padding:8px;background:#fff;border:1px solid #d8e0e4;border-radius:8px;overflow:hidden;text-decoration:none;box-sizing:border-box}
+.bio-institution-logo img{display:block;width:100%;height:100%;object-fit:contain;border-radius:0}
+.bio-institution-logo:hover,.bio-institution-logo:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.bio-institution-logo--seal img{height:100%;width:60px;object-fit:cover;object-position:right}
+.bio-institution-logos--paired .bio-institution-logo{height:58px}
+.content li.bio-fellowship-entry{list-style:none;padding:12px 0 12px 0;margin-left:-24px}
+@media(max-width:480px){.content .bio-institution-list>li{padding:14px}.content .bio-institution-entry{gap:12px;flex-direction:column}.bio-institution-logos{flex-basis:auto;justify-content:flex-start}.bio-institution-logos--paired .bio-institution-logo{width:112px}}
 </style></head>
 <body><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><div class="wrap header-inner"><a class="brand" href="../index.html"><span class="monogram">VB<span>.</span></span><span>Vishwanath Bijalwan<small>RESEARCHER · EDUCATOR</small></span></a><button class="nav-toggle" id="navToggle" aria-controls="primaryNav" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button><nav id="primaryNav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../pages/biography.html" aria-current="page">Biography</a><a href="../pages/research.html">Research</a><a href="../pages/publications.html">Publications</a><a href="../pages/teaching.html">Teaching</a><a href="../pages/people.html">People</a><a href="../pages/awards.html">Awards</a><a href="../pages/blog.html">Notes</a></nav><div class="header-tools js-only"><button type="button" class="tool-button" id="siteSearchOpen" aria-label="Search this website" title="Search (Ctrl or Command + K)"><span aria-hidden="true">⌕</span><span class="tool-word">Search</span></button><button type="button" class="tool-button" id="themeToggle" aria-label="Switch to dark theme" aria-pressed="false" title="Switch theme"><span aria-hidden="true">◐</span></button></div></div></header>
 <main id="main" class="wrap content"><p class="eyebrow">VISHWANATH BIJALWAN / BIOGRAPHY</p>
@@ -43,48 +57,57 @@
 
       <section class="biography-highlight"><p class="eyebrow">RECENT INTERNATIONAL ENGAGEMENT</p><h2 id="physical-ai-convention-2026-vietnam">Physical AI Convention 2026 · Vietnam</h2><p>On 14 November 2026, I delivered a talk at ICTU and joined the panel on taking robotics research into real-world deployment.</p><a class="text-link" href="vietnam-physical-ai-2026.html">Read the visit recap & view photographs ↗</a></section>
 <h2 id="current-position">Current Position</h2>
-      <ul>
-        <li>
-          <strong>Associate Professor</strong>, Department of CSE — ASET,
+      <ul class="bio-institution-list">
+        <li class="bio-institution-entry">
+          <span class="bio-institution-logos"><a class="bio-institution-logo" href="https://mohali.amity.edu/" target="_blank" rel="noopener noreferrer" aria-label="Amity University Punjab website (opens in a new tab)" title="Amity University Punjab"><img src="../assets/affiliations/biography-amity.png" alt="Amity University Punjab logo" loading="lazy" decoding="async"></a></span>
+          <div class="bio-entry-copy"><strong>Associate Professor</strong>, Department of CSE — ASET,
           Amity University, Mohali, Punjab, India
           <em>21 July 2025 – present</em>
           <br><br>
-          Teaching undergraduate and postgraduate courses in Artificial Intelligence, leading research initiatives, and mentoring PhD scholars in advanced AI and robotics domains.
+          Teaching undergraduate and postgraduate courses in Artificial Intelligence, leading research initiatives, and mentoring PhD scholars in advanced AI and robotics domains.</div>
+        </li>
+      <li class="bio-institution-entry">
+          <span class="bio-institution-logos"><a class="bio-institution-logo" href="https://phenikaa-uni.edu.vn/en/page/our-history" target="_blank" rel="noopener noreferrer" aria-label="Phenikaa University website (opens in a new tab)" title="Phenikaa University"><img src="../assets/affiliations/phenikaa-university.webp" alt="Phenikaa University logo" loading="lazy" decoding="async"></a></span>
+          <div class="bio-entry-copy"><strong>Visiting Professor</strong>, Phenikaa University, Hanoi, Vietnam<br><em>July 2026 – present</em></div>
         </li>
       </ul>
 
       <h2 id="employment-history">Employment History</h2>
-      <ul>
-        <li>
-          <strong>Assistant Professor</strong>, SR University
+      <ul class="bio-institution-list">
+        <li class="bio-institution-entry">
+          <span class="bio-institution-logos"><a class="bio-institution-logo" href="https://sru.edu.in/" target="_blank" rel="noopener noreferrer" aria-label="SR University website (opens in a new tab)" title="SR University"><img src="../assets/affiliations/biography-sr.png" alt="SR University logo" loading="lazy" decoding="async"></a></span>
+          <div class="bio-entry-copy"><strong>Assistant Professor</strong>, SR University
           (NIRF Rank 98 and NBA-accredited University), Warangal, Telangana, India
           <em>14 November 2023 – 15 July 2025</em>
           <br><br>
-          Teaching undergraduate and postgraduate courses in Artificial Intelligence, Computer Vision, and Deep Learning.
+          Teaching undergraduate and postgraduate courses in Artificial Intelligence, Computer Vision, and Deep Learning.</div>
         </li>
 
-        <li>
-          <strong>Visiting Professor</strong> — Collaborative Global Classroom Teaching (CGCT) Program
+        <li class="bio-institution-entry">
+          <span class="bio-institution-logos bio-institution-logos--paired"><a class="bio-institution-logo" href="https://uitm.edu.my/" target="_blank" rel="noopener noreferrer" aria-label="Universiti Teknologi MARA website (opens in a new tab)" title="Universiti Teknologi MARA"><img src="../assets/affiliations/biography-uitm.png" alt="Universiti Teknologi MARA logo" loading="lazy" decoding="async"></a><a class="bio-institution-logo" href="https://sru.edu.in/" target="_blank" rel="noopener noreferrer" aria-label="SR University website (opens in a new tab)" title="SR University"><img src="../assets/affiliations/biography-sr.png" alt="SR University logo" loading="lazy" decoding="async"></a></span>
+          <div class="bio-entry-copy"><strong>Visiting Professor</strong> — Collaborative Global Classroom Teaching (CGCT) Program
           <br>Universiti Teknologi MARA (UiTM), Malaysia & SR University, India
           <em>May 2025</em>
           <br><br>
-          Delivered invited lectures for the postgraduate course ESE614 "Intelligent Control Systems" as part of an international academic partnership.
+          Delivered invited lectures for the postgraduate course ESE614 "Intelligent Control Systems" as part of an international academic partnership.</div>
         </li>
 
-        <li>
-          <strong>Post-Doctoral Fellow</strong>, Intelligent Control and Robotics Lab (ICRS)
+        <li class="bio-institution-entry">
+          <span class="bio-institution-logos"><a class="bio-institution-logo" href="https://www.hanbat.ac.kr/eng/" target="_blank" rel="noopener noreferrer" aria-label="Hanbat National University website (opens in a new tab)" title="Hanbat National University"><img src="../assets/affiliations/biography-hanbat.png" alt="Hanbat National University logo" loading="lazy" decoding="async"></a></span>
+          <div class="bio-entry-copy"><strong>Post-Doctoral Fellow</strong>, Intelligent Control and Robotics Lab (ICRS)
           <br>Hanbat National University (HBNU), Daejeon, South Korea
           <em>01 October 2022 – 31 October 2023</em>
           <br><br>
-          Conducted advanced research in robotic systems, AI-driven control mechanisms, and multimodal sensor integration.
+          Conducted advanced research in robotic systems, AI-driven control mechanisms, and multimodal sensor integration.</div>
         </li>
 
-        <li>
-          <strong>Assistant Professor</strong>, Institute of Technology Gopeshwar
+        <li class="bio-institution-entry">
+          <span class="bio-institution-logos"><a class="bio-institution-logo bio-institution-logo--seal" href="https://itgopeshwar.ac.in/" target="_blank" rel="noopener noreferrer" aria-label="Institute of Technology Gopeshwar website (opens in a new tab)" title="Institute of Technology Gopeshwar"><img src="../assets/affiliations/biography-itg.jpg" alt="Institute of Technology Gopeshwar logo" loading="lazy" decoding="async"></a></span>
+          <div class="bio-entry-copy"><strong>Assistant Professor</strong>, Institute of Technology Gopeshwar
           <br>State Government Institute affiliated with Uttarakhand Technical University, Dehradun, Uttarakhand, India
           <em>03 October 2013 – 23 September 2022</em>
           <br><br>
-          Established research programs in computer vision and AI, supervised undergraduate projects, and developed curriculum for emerging technologies.
+          Established research programs in computer vision and AI, supervised undergraduate projects, and developed curriculum for emerging technologies.</div>
         </li>
 
         <li>
@@ -94,17 +117,19 @@
           Worked as project coordinator for the World Bank–funded Technical Education Quality Improvement Programme-III, contributing to institute development, workshops, training, and overall project coordination.
         </li>
 
-        <li>
-          <strong>Assistant Professor</strong>, Department of Electronics and Communication Engineering
+        <li class="bio-institution-entry">
+          <span class="bio-institution-logos"><a class="bio-institution-logo" href="https://uudoon.in/" target="_blank" rel="noopener noreferrer" aria-label="Uttaranchal University website (opens in a new tab)" title="Uttaranchal University"><img src="../assets/affiliations/biography-uu.svg" alt="Uttaranchal University logo" loading="lazy" decoding="async"></a></span>
+          <div class="bio-entry-copy"><strong>Assistant Professor</strong>, Department of Electronics and Communication Engineering
           <br>Uttaranchal Institute of Technology, Dehradun (now Uttaranchal University), Uttarakhand, India
-          <em>February 2013 – September 2013</em>
+          <em>February 2013 – September 2013</em></div>
         </li>
 
-        <li>
-          <strong>Network Field Engineer</strong>, HCL Infosystems Limited
+        <li class="bio-institution-entry">
+          <span class="bio-institution-logos"><a class="bio-institution-logo" href="https://www.hclinfosystems.in/" target="_blank" rel="noopener noreferrer" aria-label="HCL Infosystems website (opens in a new tab)" title="HCL Infosystems"><img src="../assets/affiliations/biography-hcl.png" alt="HCL Infosystems logo" loading="lazy" decoding="async"></a></span>
+          <div class="bio-entry-copy"><strong>Network Field Engineer</strong>, HCL Infosystems Limited
           <em>February 2010 – August 2010</em>
           <br><br>
-          Worked on the Uttarakhand State Wide Area Network (UKSWAN) government project, managing optical-fiber-based networking, routing and switching, and network security (hubs, firewalls, routers).
+          Worked on the Uttarakhand State Wide Area Network (UKSWAN) government project, managing optical-fiber-based networking, routing and switching, and network security (hubs, firewalls, routers).</div>
         </li>
       </ul>
 
@@ -166,11 +191,12 @@
           Offered position as Researcher and Lecturer in Computer Science and AI research.
         </li>
 
-        <li>
-          <strong>DAAD Postdoc-NeT-AI Award (Germany)</strong>
+        <li class="bio-institution-entry bio-fellowship-entry">
+          <span class="bio-institution-logos"><a class="bio-institution-logo" href="https://www.fau.eu/" target="_blank" rel="noopener noreferrer" aria-label="FAU Erlangen–Nürnberg website (opens in a new tab)" title="FAU Erlangen–Nürnberg"><img src="../assets/affiliations/biography-fau.png" alt="FAU Erlangen–Nürnberg logo" loading="lazy" decoding="async"></a></span>
+          <div class="bio-entry-copy"><strong>DAAD Postdoc-NeT-AI Award (Germany)</strong>
           <em>2024</em>
           <br><br>
-          Selected as a DAAD AInet fellow for the Postdoc-NeT-AI 04/2024 Networking Week on AI Safety and Security at FAU Erlangen-Nuremberg, interacting with researchers from the MAD Lab, Siemens, and TÜV Rheinland.
+          Selected as a DAAD AInet fellow for the Postdoc-NeT-AI 04/2024 Networking Week on AI Safety and Security at FAU Erlangen-Nuremberg, interacting with researchers from the MAD Lab, Siemens, and TÜV Rheinland.</div>
         </li>
 
         <li>
@@ -198,6 +224,8 @@
           Recognized for outstanding contributions in engineering research and innovation at the state level.
         </li>
       </ul>
+
+      <details class="bio-logo-sources"><summary>Institutional logo sources</summary><p>Amity University Punjab, Hanbat National University, FAU, UiTM and Phenikaa: existing homepage logo assets. Other logos: <a href="https://www.careervira.com/en-US/institute/sr-university-warangal">SR University</a>, <a href="https://itgopeshwar.ac.in/">Institute of Technology Gopeshwar</a>, <a href="https://uudoon.in/">Uttaranchal University</a> (current logo), and <a href="https://www.hclinfosystems.in/">HCL Infosystems</a>.</p></details>
     </section>
 
     <aside>
