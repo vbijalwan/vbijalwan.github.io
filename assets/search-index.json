@@ -532,5 +532,29 @@
     "text": "Nana Ji, maternal grandfather of Dr. Vishwanath Bijalwan, respected astrologer and community leader in the Ranwain region of Uttarakhand. A lifelong inspiration through selfless service, compassion, family care and community welfare.",
     "url": "pages/people.html#vasvanand-semwal",
     "type": "Mentors & Students"
+  },
+  {
+    "title": "Motion into signals",
+    "text": "WEARABLE SENSING · HAR. Compare illustrative accelerometer signals from walking, running and standing. See how a temporal window changes with activity. Interactive research animation with synthetic data.",
+    "url": "index.html#demo-imu",
+    "type": "Research demonstration"
+  },
+  {
+    "title": "Plantar pressure in motion",
+    "text": "GAIT BIOMECHANICS. Follow a schematic pressure pattern from heel contact through forefoot loading to toe-off. Interactive research animation with synthetic data.",
+    "url": "index.html#demo-pressure",
+    "type": "Research demonstration"
+  },
+  {
+    "title": "A hand that adapts",
+    "text": "SOFT ROBOTICS · SMA ACTUATION. Visualize coordinated finger flexion and release in a simplified tendon-driven robotic hand. Interactive research animation with synthetic data.",
+    "url": "index.html#demo-robot",
+    "type": "Research demonstration"
+  },
+  {
+    "title": "From request to decision",
+    "text": "TRUSTWORTHY AI · AGENT SECURITY. Explore a simplified provenance gate: a trusted request proceeds, while an untrusted instruction is held for review. Interactive research animation with synthetic data.",
+    "url": "index.html#demo-trust",
+    "type": "Research demonstration"
   }
 ]
